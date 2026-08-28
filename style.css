@@ -65,10 +65,12 @@ img {
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
+    order: 3;
 }
 
 .caixa-suporte3{
     display: flex;
     flex-direction: column;
     justify-content: center;
+    order: 2;
 }
