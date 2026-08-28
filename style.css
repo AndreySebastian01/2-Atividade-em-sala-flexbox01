@@ -19,10 +19,8 @@ h1 {
     margin: auto;
     background-color: antiquewhite;
     border: solid 2px #212427;
-
     display: flex;
     justify-content: flex-start;
-    align-items: flex-start;
     flex-direction: row;
 }
 
@@ -61,4 +59,16 @@ h1 {
 
 img {
     width: 20%;
+}
+
+.caixa-suporte2{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.caixa-suporte3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
