@@ -37,10 +37,14 @@ h1 {
 
 .cor2 {
     background-color: #63B1BC;
+    align-self: flex-end;
+    order: 3;
 }
 
 .cor3 {
     background-color: #EFB661;
+    align-self: center;
+    order: 2;
 }
 
 .instrucoes {
@@ -59,18 +63,4 @@ h1 {
 
 img {
     width: 20%;
-}
-
-.caixa-suporte2{
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    order: 3;
-}
-
-.caixa-suporte3{
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    order: 2;
 }
